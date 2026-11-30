@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<title>Mōkaru Kankei – Vende e encontra</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;--bg:#fff;--card:#fff;--tx:#1b1a17;--mut:#6b675d;--y:#ffc400;--y2:#ffe27a;--bd:#efe9d3;--soft:#fff8de;--sh:0 10px 28px rgba(180,140,0,.16)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--tx);font-family:"Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#fff;z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);padding:14px 18px;border-bottom:1px solid var(--bd);box-shadow:0 2px 14px rgba(0,0,0,.04)}
+.row{display:flex;gap:12px;align-items:center;max-width:1000px;margin:0 auto}
+.nm{font-size:32px;font-weight:800;letter-spacing:-.5px;line-height:1.1}
+.nm b{background:var(--y);padding:0 .22em;border-radius:10px;font-weight:800}
+.promo{background:linear-gradient(90deg,var(--y),var(--y2));text-align:center;font-weight:700;padding:10px 12px;font-size:14px}
+main{max-width:1000px;margin:0 auto;padding:18px 16px}
+.hero{background:linear-gradient(135deg,#ffd60a,#ffb800);border-radius:28px;padding:30px 22px;margin-bottom:14px;position:relative;overflow:hidden;box-shadow:var(--sh)}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.35)}
+.hero h1{margin:0 0 10px;font-size:30px;line-height:1.15;letter-spacing:-.8px;position:relative}
+.hero h1 span{background:#fff;padding:0 .2em;border-radius:10px;display:inline-block;margin-top:4px}
+.hero p{margin:0 0 18px;max-width:520px;position:relative;color:#3b3722}
+.hero .acts{position:relative}
+button{font:inherit;cursor:pointer;border:0;border-radius:14px;padding:14px 18px;font-weight:700;transition:transform .15s,box-shadow .15s}
+button:active{transform:scale(.97)}
+.y{background:var(--y);color:var(--tx);box-shadow:0 6px 16px rgba(255,196,0,.4)}
+.hero .y{background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.hero .o{background:transparent;border:2px solid var(--tx);color:var(--tx)}
+.k{background:var(--soft);color:var(--tx);border:1.5px solid var(--y)}
+.o{background:#fff;color:var(--tx);border:1.5px solid var(--bd)}
+input,select,textarea{width:100%;padding:13px 14px;border:1.5px solid var(--bd);border-radius:14px;background:#fff;color:var(--tx);font:inherit;outline:none;transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus,textarea:focus{border-color:var(--y);box-shadow:0 0 0 4px rgba(255,196,0,.25)}
+#q{padding:15px 16px;border-radius:16px;box-shadow:var(--sh)}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 14px}
+.trust div{background:var(--soft);border:1px solid var(--bd);border-radius:16px;padding:12px;font-size:13px;font-weight:600}
+h2.t{font-size:22px;letter-spacing:-.4px;margin:28px 0 12px}
+h2.t::after{content:"";display:block;width:44px;height:5px;border-radius:9px;background:var(--y);margin-top:6px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0}
+.chip{white-space:nowrap;background:#fff;color:var(--tx);border:1.5px solid var(--bd);border-radius:99px;padding:9px 16px;font-weight:600}
+.chip.on{background:var(--y);border-color:var(--y)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:20px;overflow:hidden;cursor:pointer;position:relative;box-shadow:0 2px 10px rgba(0,0,0,.04);transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--sh)}
+.img{height:140px;background:linear-gradient(135deg,#fff8de,#ffeeaa);display:flex;align-items:center;justify-content:center;font-size:56px;overflow:hidden}
+.img img{width:100%;height:100%;object-fit:cover}
+.card .b{padding:14px}.card h3{margin:0 0 6px;font-size:15px;line-height:1.3}
+.pr{font-weight:800;font-size:17px}.pr i{font-style:normal;background:var(--y);padding:2px 10px;border-radius:99px}
+.mut{color:var(--mut);font-size:13px}
+.tag{position:absolute;top:10px;left:10px;background:#fff;color:var(--tx);font-size:11px;font-weight:700;padding:4px 10px;border-radius:99px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.req{background:#fff;border:1px solid var(--bd);border-left:6px solid var(--y);border-radius:16px;padding:14px;margin-bottom:10px;display:flex;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.steps>div{background:var(--soft);border-radius:20px;padding:18px}
+.steps b{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--y);align-items:center;justify-content:center;margin-bottom:8px}
+.modal{position:fixed;inset:0;background:rgba(27,26,23,.5);backdrop-filter:blur(3px);display:none;align-items:flex-end;justify-content:center;z-index:20}
+.modal.on{display:flex}
+.sheet{background:#fff;width:100%;max-width:560px;max-height:93%;overflow:auto;border-radius:28px 28px 0 0;padding:20px 20px calc(22px + env(safe-area-inset-bottom,0px));border-top:6px solid var(--y)}
+.sheet h2{margin:0 0 8px;letter-spacing:-.4px}.sheet label{display:block;font-size:13px;font-weight:600;color:var(--mut);margin:12px 0 5px}
+.acts{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}.acts>*{flex:1;text-align:center;text-decoration:none}
+.box{background:var(--soft);border:1px solid var(--bd);border-radius:14px;padding:12px;margin-top:10px;font-size:14px}
+.box div{display:flex;justify-content:space-between;gap:10px;padding:2px 0}
+.gal{width:100%;max-width:260px;aspect-ratio:1;margin:0 auto;border:2px dashed var(--y);border-radius:20px;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:64px;overflow:hidden}.gal img{width:100%;height:100%;object-fit:cover}
+a.btn{display:block;border-radius:14px;padding:14px 18px;font-weight:700}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--y);color:var(--tx);padding:12px 20px;border-radius:14px;display:none;z-index:30;font-weight:700;max-width:90%;box-shadow:var(--sh)}
+footer{text-align:center;padding:26px 16px;color:var(--mut);font-size:13px;border-top:1px solid var(--bd)}
+.lk{background:none;color:var(--mut);text-decoration:underline;padding:4px;box-shadow:none;font-weight:500}
+.empty{color:var(--mut);padding:20px 0;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="row"><div class="nm" id="nm">Mōkaru <b>Kankei</b></div></div></header>
+<div class="promo" id="promo"></div>
+<main>
+<div class="hero"><h1>Vende o que tens.<br><span>Encontra o que procuras.</span></h1><p>Sem contas e sem complicações. Tira uma foto e a descrição do produto é escrita automaticamente. O teu produto vai ao encontro de quem o procura.</p><div class="acts"><button class="y" onclick="sell()">📸 Vender um produto</button><button class="o" onclick="want()">🔎 Procuro um produto</button></div></div>
+<div class="trust"><div>🛡️ Verificação anti-robô</div><div>🚩 Denúncias e moderação</div><div>💬 Contacto direto por WhatsApp</div><div>🎁 Taxas a 0 na promoção</div></div>
+<input id="q" placeholder="Pesquisar produtos…" aria-label="Pesquisar">
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+<h2 class="t">Compradores à procura</h2>
+<div id="reqs"></div>
+<h2 class="t">Como funciona</h2><div class="steps"><div><b>1</b><br><strong>Carrega a foto</strong><div class="mut">Escolhe a imagem do produto na tua galeria.</div></div><div><b>2</b><br><strong>Descrição automática</strong><div class="mut">O site descreve o produto de forma persuasiva. Tu só confirmas.</div></div><div><b>3</b><br><strong>Encontra o comprador</strong><div class="mut">O teu produto vai ao encontro de quem o procura, e falam por WhatsApp.</div></div></div>
+</main>
+<footer><div class="acts" style="max-width:420px;margin:0 auto 16px"><button class="y" onclick="share()">Partilhar no WhatsApp</button><button class="o" onclick="copyLink()">Copiar link</button></div>Anúncios marcados como “Exemplo” são de demonstração.<br><button class="lk" onclick="gate()">Área do criador</button></footer>
+<div class="modal" id="m"><div class="sheet" id="s"></div></div>
+<div id="toast"></div>
+<script>
+var CATS=["Roupa e calçado","Eletrónica","Carros","Imóveis","Alimentação","Serviços","Casa","Outros"],cat="Todas";
+var ADS=[
+{id:1,t:"Sapatos de couro pretos",p:28000,c:"Roupa e calçado",e:"👞",s:"Exemplo",w:"",d:"Sapatos elegantes de couro, ideais para trabalho e festas. Confortáveis e fáceis de combinar com qualquer roupa.",demo:1},
+{id:2,t:"Câmara fotográfica digital",p:150000,c:"Eletrónica",e:"📷",s:"Exemplo",w:"",d:"Câmara compacta para captar os melhores momentos, com lente nítida e fácil de usar.",demo:1},
+{id:3,t:"Smartphone com garantia",p:185000,c:"Eletrónica",e:"📱",s:"Exemplo",w:"",d:"Telemóvel moderno, ecrã grande e bateria para o dia todo.",demo:1},
+{id:4,t:"Bolo de aniversário por encomenda",p:25000,c:"Alimentação",e:"🎂",s:"Exemplo",w:"",d:"Bolo fresco e personalizado para tornar a tua festa inesquecível.",demo:1}
+];
+var REQ=[{id:1,t:"Procuro sapatos para trabalho",max:35000,w:"",n:"Exemplo"},{id:2,t:"Procuro uma câmara para fotos",max:200000,w:"",n:"Exemplo"}];
+var st={lf:0,sf:0,sales:0,pubs:0,hid:0},nid=5,rid=3,cur=null;
+function $(i){return document.getElementById(i)}
+function kz(n){return Number(n).toLocaleString("pt-PT")+" Kz"}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function toast(t){var x=$("toast");x.textContent=t;x.style.display="block";setTimeout(function(){x.style.display="none"},3000)}
+function promo(){return new Date()<new Date("2027-01-03T00:00:00+01:00")}
+function lf(p){return promo()?0:(p<=20000?100:200)}
+function sf(){return promo()?0:100}
+function wa(n,t){var d=String(n||"").replace(/\D/g,"");if(d.length==9)d="244"+d;return d.length>=11?"https://wa.me/"+d+"?text="+encodeURIComponent(t):""}
+function tok(s){var st=["procuro","quero","preciso","comprar","para","com","uma","novo","nova","muito","boas","bom"];return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").split(/[^a-z0-9]+/).map(function(w){return w.replace(/s$/,"")}).filter(function(w){return w.length>=4&&st.indexOf(w)<0})}
+function hit(a,b){var x=tok(a),y=tok(b);return x.some(function(w){return y.indexOf(w)>-1})}
+$("promo").innerHTML=promo()?"🎉 Promoção de festas: sem taxas até 2 de janeiro!":"Taxa de publicação: 100 a 200 Kz por produto.";
+function chips(){$("chips").innerHTML=["Todas"].concat(CATS).map(function(c,i){return '<button class="chip'+(c==cat?" on":"")+'" data-c="'+i+'">'+c+'</button>'}).join("");[].forEach.call(document.querySelectorAll(".chip"),function(b){b.onclick=function(){cat=["Todas"].concat(CATS)[b.getAttribute("data-c")];chips();render()}})}
+function render(){
+var q=$("q").value,r=ADS.filter(function(a){return !a.sold&&!a.hid&&(cat=="Todas"||a.c==cat)&&(!q||hit(q,a.t+" "+a.c+" "+a.d)||(a.t+a.d).toLowerCase().indexOf(q.toLowerCase())>-1)}).reverse();
+$("grid").innerHTML=r.length?r.map(function(a){return '<div class="card" data-id="'+a.id+'">'+(a.demo?'<span class="tag">Exemplo</span>':'')+'<div class="img">'+(a.img?'<img src="'+a.img+'" alt="">':a.e||"🛍️")+'</div><div class="b"><h3>'+esc(a.t)+'</h3><div class="pr"><i>'+kz(a.p)+'</i></div><div class="mut">'+esc(a.c)+'</div></div></div>'}).join(""):'<div class="empty" style="grid-column:1/-1">Nenhum produto encontrado. Sê o primeiro a vender!</div>';
+[].forEach.call(document.querySelectorAll(".card"),function(c){c.onclick=function(){detail(+c.getAttribute("data-id"))}});
+$("reqs").innerHTML=REQ.map(function(r){var n=ADS.filter(function(a){return !a.sold&&hit(r.t,a.t+" "+a.c)}).length;return '<div class="req"><div><b>'+esc(r.t)+'</b><div class="mut">Até '+kz(r.max)+' · '+n+' produto(s) combinam</div></div><button class="k" data-r="'+r.id+'">Tenho isto</button></div>'}).join("");
+[].forEach.call(document.querySelectorAll("[data-r]"),function(b){b.onclick=function(){offer(+b.getAttribute("data-r"))}})}
+$("q").oninput=render;
+function show(h){$("s").innerHTML=h;$("m").classList.add("on")}
+function closeM(){$("m").classList.remove("on")}
+$("m").onclick=function(e){if(e.target==this)closeM()};
+function get(id){return ADS.filter(function(a){return a.id==id})[0]}
+var ok=false,nx=null,qa=0,t0=0,nPub=0,nReq=0;
+function human(n){nx=n;var a=2+Math.floor(Math.random()*8),b=2+Math.floor(Math.random()*8);qa=a+b;show('<h2>🤖 Verificação de segurança</h2><p>Confirma que és uma pessoa. Quanto é <b>'+a+' + '+b+'</b>?</p><input id="hv" type="number" inputmode="numeric" placeholder="Resposta"><div class="acts"><button class="y" onclick="chk()">Verificar</button><button class="o" onclick="closeM()">Cancelar</button></div>')}
+function chk(){if(+$("hv").value===qa){ok=true;closeM();nx()}else{toast("Resposta errada. Tenta outra vez.");human(nx)}}
+function bad(s){return /(https?:|www\.|\.com\b|\.ly\b|bitcoin|cripto|western union|adiantad|dinheiro f[aá]cil|investimento garantido)/i.test(s)}
+function guard(txt){if($("hp")&&$("hp").value)return false;if(Date.now()-t0<3000){toast("Calma! Aguarda uns segundos e tenta de novo.");return false}if(bad(txt)){toast("O texto tem ligações ou frases suspeitas. Remove-as para continuar.");return false}return true}
+function report(id){var a=get(id);a.rep=(a.rep||0)+1;if(a.rep>=3){a.hid=1;st.hid++;render()}closeM();toast("Denúncia recebida. Obrigado por ajudares a manter o site seguro!")}
+
+function detail(id){var a=get(id);cur=a;var l=wa(a.w,"Olá! Tenho interesse em: "+a.t);
+show('<div class="img" style="border-radius:14px;height:190px">'+(a.img?'<img src="'+a.img+'" alt="">':a.e||"🛍️")+'</div><h2 style="margin-top:12px">'+esc(a.t)+'</h2><div class="pr" style="font-size:22px"><i>'+kz(a.p)+'</i></div><p>'+esc(a.d)+'</p><p class="mut">Categoria: '+esc(a.c)+' · Vendedor: '+esc(a.s)+'</p><div class="box">⚠️ Dicas de segurança: não pagues adiantado a desconhecidos, encontra-te em locais públicos e confirma o produto antes de pagar.</div><div class="acts"><button class="y" onclick="buy('+id+')">Comprar</button>'+(l?'<a class="btn o" href="'+l+'" target="_blank" rel="noopener">💬 WhatsApp</a>':'')+'</div><div class="acts"><button class="o" onclick="report('+id+')">🚩 Denunciar</button><button class="o" onclick="closeM()">Fechar</button></div>')}
+function buy(id){var a=get(id);
+show('<h2>Confirmar compra</h2><p>'+esc(a.t)+'</p><div class="box"><div><span>Preço do produto</span><b>'+kz(a.p)+'</b></div><div><span>Total a pagar</span><b>'+kz(a.p)+'</b></div></div><label>Método de pagamento</label><select><option>Multicaixa Express</option><option>Transferência bancária</option><option>Pagamento no encontro</option></select><div class="acts"><button class="y" onclick="done('+id+')">Confirmar</button><button class="o" onclick="detail('+id+')">Voltar</button></div><p class="mut">Demonstração: nenhum pagamento real é feito.</p>')}
+function done(id){var a=get(id);a.sold=true;st.sales++;st.sf+=sf();closeM();render();toast("Compra registada! O vendedor recebe "+kz(a.p-sf())+".")}
+
+function want(){if(!ok){human(want);return}t0=Date.now();show('<h2>🔎 Procuro um produto</h2><p class="mut">Diz o que procuras e os vendedores vão ao teu encontro.</p><label>O que procuras?</label><input id="rt" placeholder="Ex.: sapatos pretos tamanho 42"><label>Preço máximo (Kz)</label><input id="rm" type="number" inputmode="numeric"><label>O teu WhatsApp</label><input id="rw" type="tel" placeholder="9XX XXX XXX"><input id="hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;height:0;opacity:0" aria-hidden="true"><div class="acts"><button class="y" onclick="addReq()">Publicar pedido</button></div>')}
+function addReq(){var t=$("rt").value.trim(),m=+$("rm").value;if(!t||!m){toast("Preenche o que procuras e o preço máximo.");return}if(!wa($("rw").value,"")){toast("Indica um WhatsApp válido (9 dígitos).");return}if(nReq>=3){toast("Limite de 3 pedidos por sessão atingido.");return}if(!guard(t))return;nReq++;
+REQ.push({id:rid++,t:t,max:m,w:$("rw").value,n:"Tu"});render();
+var ms=ADS.filter(function(a){return !a.sold&&a.p<=m&&hit(t,a.t+" "+a.c)});
+show('<h2>Pedido publicado! ✅</h2>'+(ms.length?'<p>🎯 Já temos '+ms.length+' produto(s) para ti:</p>'+ms.map(function(a){return '<div class="req"><div><b>'+esc(a.t)+'</b><div class="mut">'+kz(a.p)+'</div></div><button class="k" onclick="detail('+a.id+')">Ver</button></div>'}).join(""):'<p>Ainda não há produtos iguais, mas o teu pedido fica visível para todos os vendedores.</p>')+'<div class="acts"><button class="o" onclick="closeM()">Fechar</button></div>')}
+function offer(id){var r=REQ.filter(function(x){return x.id==id})[0],ms=ADS.filter(function(a){return !a.sold&&hit(r.t,a.t+" "+a.c)}),l=wa(r.w,"Olá! Tenho o que procuras: "+r.t);
+show('<h2>'+esc(r.t)+'</h2><p class="mut">Até '+kz(r.max)+'</p>'+(ms.length?'<p>Produtos que combinam:</p>'+ms.map(function(a){return '<div class="req"><div><b>'+esc(a.t)+'</b><div class="mut">'+kz(a.p)+'</div></div><button class="k" onclick="detail('+a.id+')">Ver</button></div>'}).join(""):"")+'<div class="acts"><button class="y" onclick="sell()">Vender o meu produto</button>'+(l?'<a class="btn o" href="'+l+'" target="_blank" rel="noopener">💬 Falar com o comprador</a>':'')+'</div>')}
+
+var photo=null,photoUrl=null;
+function pick(){$("ph").click()}
+function sell(){if(!ok){human(sell);return}t0=Date.now();photo=null;photoUrl=null;
+show('<h2>📸 Vender um produto</h2><p class="mut">Escolhe a foto e a descrição preenche-se sozinha.</p><label>Foto do produto</label><div id="gal" class="gal">🖼️</div><input type="file" id="ph" accept="image/*" hidden><button class="y" style="width:100%;margin-top:10px" onclick="pick()">Carregar imagem</button><div id="ai" class="mut"></div><label>Nome do produto</label><input id="n"><label>Categoria</label><select id="ct">'+CATS.map(function(c){return "<option>"+c+"</option>"}).join("")+'</select><label>Descrição (podes editar)</label><textarea id="d" rows="5"></textarea><label>Preço (Kz)</label><input id="p" type="number" inputmode="numeric" oninput="fees()"><label>O teu nome</label><input id="sn"><label>O teu WhatsApp</label><input id="sw" type="tel" placeholder="9XX XXX XXX"><input id="hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;height:0;opacity:0" aria-hidden="true"><div class="box" id="fb"></div><div class="acts"><button class="y" onclick="pub()">Publicar produto</button></div>');
+$("ph").onchange=function(){var f=this.files[0];if(!f)return;photo=f;var r=new FileReader();r.onload=function(){photoUrl=r.result;$("gal").innerHTML='<img src="'+r.result+'" alt="">'};r.readAsDataURL(f);fill(f)};fees()}
+function fees(){var p=+($("p")||{}).value||0;$("fb").innerHTML='<div><span>Taxa de publicação</span><b>'+(promo()?"0 Kz (promoção)":kz(p?lf(p):100)+" a "+kz(200))+'</b></div><div><span>Se vender, ficas com</span><b>'+(p?kz(p-sf()):"o preço")+(sf()?" (menos "+kz(sf())+")":"")+'</b></div>'}
+function tpl(n,c){return "Procuras "+n+"? Esta é a tua oportunidade. Produto da categoria "+c.toLowerCase()+", pronto a usar, com ótimo aspeto e preço justo. Fala diretamente com o vendedor e combina já a entrega. Quem chega primeiro, leva!"}
+function shrink(f){return new Promise(function(ok,no){var i=new Image();i.onload=function(){var s=Math.min(1,800/Math.max(i.width,i.height)),c=document.createElement("canvas");c.width=i.width*s;c.height=i.height*s;c.getContext("2d").drawImage(i,0,0,c.width,c.height);c.toBlob(function(b){b?ok(b):no()},"image/jpeg",.8)};i.onerror=no;i.src=URL.createObjectURL(f)})}
+async function fill(f){var out=$("ai");out.textContent="✨ A analisar a imagem…";var j=null;
+try{var s=window.claude&&await claude.use("sample");if(s){var lim=await s.limits();if(lim.images){var b=await shrink(f);var r=await s("Observa a imagem deste produto à venda. Responde apenas com JSON válido no formato {\"nome\":\"...\",\"categoria\":\"...\",\"descricao\":\"...\"}. A categoria deve ser uma de: "+CATS.join(", ")+". A descrição é em português de Portugal, persuasiva, com 3 a 4 frases, e descreve o que se vê (tipo de produto, cor, forma, características visíveis) e as suas qualidades. Não inventes marca, preço nem estado que não se veja.",{images:[b],modelTier:"quick"});var m=String(r.text).match(/\{[\s\S]*\}/);j=JSON.parse(m[0])}}}catch(e){j=null}
+if(j&&j.descricao){if(!$("n").value)$("n").value=j.nome||"";if(CATS.indexOf(j.categoria)>-1)$("ct").value=j.categoria;$("d").value=j.descricao;out.textContent="✅ Descrição criada a partir da imagem. Confirma e edita se quiseres."}
+else{out.textContent="Não foi possível analisar a imagem agora. Escreve o nome e carrega em publicar: a descrição é criada com base nele.";$("d").dataset.auto="1"}}
+function pub(){var n=$("n").value.trim(),p=+$("p").value;if(!n||!p){toast("Preenche o nome e o preço.");return}if(p<100||p>500000000){toast("Indica um preço válido.");return}if(!wa($("sw").value,"")){toast("Indica um WhatsApp válido (9 dígitos).");return}if(nPub>=5){toast("Limite de 5 produtos por sessão atingido.");return}if(!guard(n+" "+$("d").value+" "+$("sn").value))return;nPub++;
+var d=$("d").value.trim()||tpl(n,$("ct").value),a={id:nid++,t:n,p:p,c:$("ct").value,d:d,s:$("sn").value.trim()||"Vendedor",w:$("sw").value,img:photoUrl};
+ADS.push(a);st.pubs++;st.lf+=lf(p);render();
+var ms=REQ.filter(function(r){return r.max>=p&&hit(r.t,n+" "+a.c)});
+show('<h2>Produto publicado! 🎉</h2>'+(ms.length?'<p>🎯 Encontrámos '+ms.length+' comprador(es) à procura de algo assim:</p>'+ms.map(function(r){var l=wa(r.w,"Olá! Tenho o que procuras: "+n+" por "+kz(p));return '<div class="req"><div><b>'+esc(r.t)+'</b><div class="mut">Até '+kz(r.max)+'</div></div>'+(l?'<a class="btn k" href="'+l+'" target="_blank" rel="noopener">Contactar</a>':'')+'</div>'}).join(""):'<p>O teu produto já está visível para todos e fica à espera de quem o procura.</p>')+'<div class="acts"><button class="o" onclick="closeM()">Fechar</button></div>')}
+
+function gate(){show('<h2>Área do criador</h2><p class="mut">Só o criador deve entrar aqui.</p><input id="pn" type="password" placeholder="Código"><div class="acts"><button class="y" onclick="enter()">Entrar</button></div>')}
+function enter(){var v=$("pn").value,pin=null;if(!v)return;try{pin=localStorage.getItem("pin")}catch(e){}
+if(!pin){try{localStorage.setItem("pin",v)}catch(e){}pin=v;toast("Código criado.")}
+if(v!==pin){toast("Código errado.");return}
+show('<h2>Conta do criador · Rápido</h2><div class="box"><div><span>Estado</span><b>'+(promo()?"Promoção até 2 jan. (taxas a 0)":"Taxas ativas")+'</b></div><div><span>Produtos publicados</span><b>'+st.pubs+'</b></div><div><span>Vendas</span><b>'+st.sales+'</b></div><div><span>Taxas de publicação</span><b>'+kz(st.lf)+'</b></div><div><span>Taxas de venda</span><b>'+kz(st.sf)+'</b></div><div><span>Anúncios ocultados por denúncias</span><b>'+st.hid+'</b></div><div><span>Total ganho</span><b>'+kz(st.lf+st.sf)+'</b></div></div><h3>Tabela de taxas (depois da promoção)</h3><div class="box"><div><span>Publicar até 20.000 Kz</span><b>100 Kz</b></div><div><span>Publicar acima de 20.000 Kz</span><b>200 Kz</b></div><div><span>Por cada venda</span><b>100 Kz</b></div></div><p class="mut">A taxa de venda é descontada ao vendedor e o comprador paga só o preço do anúncio. O vendedor vê sempre quanto vai receber antes de publicar.</p><p class="mut">Demonstração: os valores só existem neste navegador. Para receberes lucros reais é preciso uma base de dados e um sistema de pagamentos.</p><div class="acts"><button class="o" onclick="closeM()">Fechar</button></div>')}
+function share(){window.open("https://wa.me/?text="+encodeURIComponent("Conhece o Mōkaru Kankei: vende e encontra produtos sem complicações. "+location.href),"_blank")}
+function copyLink(){try{navigator.clipboard.writeText(location.href).then(function(){toast("Link copiado!")},function(){toast("Não foi possível copiar.")})}catch(e){toast("Não foi possível copiar.")}}
+chips();render();
+</script>
+</body>
+</html>
